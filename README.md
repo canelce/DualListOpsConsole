@@ -19,9 +19,6 @@ cmake --build build
 
 On Windows/CLion, simply open the folder and use the bundled Ninja toolchain.
 
-## Running
-After building, run the executable (e.g., `build/CMPE242_First_Project`). Follow the prompts to interact with the two lists. Option 15 prints sample command sequences in Turkish to help new users get started.
-
 ## Contributors
 - Can Servet Elçe
 - Taha Özkan
